@@ -1,0 +1,30 @@
+{
+  "instruments": [
+    {
+      "symbol": "AAPL",
+      "name": "Apple Inc.",
+      "type": "stock",
+      "exchange": "NASDAQ",
+      "currency": "USD"
+    },
+    {
+      "symbol": "BTC-USD",
+      "name": "Bitcoin USD",
+      "type": "crypto",
+      "exchange": "Cryptocurrency",
+      "currency": "USD"
+    },
+    {
+      "symbol": "EURUSD=X",
+      "name": "EUR/USD",
+      "type": "forex",
+      "exchange": "Forex",
+      "currency": "USD"
+    }
+  ],
+  "metadata": {
+    "lastUpdated": "2025-01-10T00:00:00Z",
+    "dataSource": "Yahoo Finance API",
+    "version": "1.0"
+  }
+}
